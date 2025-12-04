@@ -1,0 +1,2 @@
+# nooz
+QR okuyucu
